@@ -51,6 +51,6 @@ I enjoy understanding how systems work under the hood—not only how to design a
 
 | Project | Description | Tech Stack | 
 | ----- | ----- | ----- | 
-| **BusyBee — Secure Tasks Service** | A Spring Boot REST API backend for managing tasks and comments built with a strong focus on **Secure Coding**, strict input validation (Value Objects & OWASP SafeTypes), and immutable domain modeling. | Java, Spring Boot, REST API, OWASP SafeTypes | 
-| **College Management System** | A Java CLI application for managing lecturers, committees, and departments with sorting, comparisons, salary undo history, and binary persistence. Designed with **Factory**, **Memento**, **Facade**, and **Strategy** patterns. | Java, OOP, Design Patterns | 
+| [**BusyBee — Secure Tasks Service**](https://github.com/OmerHarazi/Secure_Dev_Project) | A Spring Boot REST API backend for managing tasks and comments built with a strong focus on **Secure Coding**, strict input validation (Value Objects & OWASP SafeTypes), and immutable domain modeling. | Java, Spring Boot, REST API, OWASP SafeTypes | 
+| [**College Management System**](https://github.com/OmerHarazi/Project_In_Object_Oriented_Design) | A Java CLI application for managing lecturers, committees, and departments with sorting, comparisons, salary undo history, and binary persistence. Designed with **Factory**, **Memento**, **Facade**, and **Strategy** patterns. | Java, OOP, Design Patterns | 
 | [**Drupal Site with Docker**](https://github.com/Gunsz-hash/DevTools_Project_Itamar_Omer) | Containerized Drupal CMS backed by PostgreSQL over an internal Docker network, fully automated with Bash scripts for setup, database backup, cross-machine Linux restore, and cleanup. | Docker, PostgreSQL, Drupal, Bash, Linux, Git | 
